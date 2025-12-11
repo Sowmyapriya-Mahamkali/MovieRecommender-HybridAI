@@ -1,15 +1,20 @@
-/data/movie_similarity_matrix.pkl
-/data/ratings.tsv
-/data/ratings.csv
-/data/movies.csv
-/data/movies_metadata.csv
-/data/movie_content.csv
-/data/keywords.csv
-/data/clean_content.csv
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-/recommender_app/movie_similarity_matrix.pkl
+# Virtual environment
+venv/
 
-echo venv/ > .gitignore
-echo __pycache__/ >> .gitignore
-echo *.pyc >> .gitignore
-echo .DS_Store >> .gitignore
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other large files
+*.csv
+*.h5
+*.pkl
