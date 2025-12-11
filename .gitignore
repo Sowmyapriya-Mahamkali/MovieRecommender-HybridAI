@@ -8,3 +8,8 @@
 /data/clean_content.csv
 
 /recommender_app/movie_similarity_matrix.pkl
+
+echo venv/ > .gitignore
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo .DS_Store >> .gitignore
