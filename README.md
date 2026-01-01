@@ -1,5 +1,4 @@
 # Hybrid-Movie-Recommender   
-#### Ankita Patil
 ---
 ## Executive Summary
 
@@ -13,8 +12,6 @@ The hybrid movie recommender has been used to build an app where users can rate 
 ### Problem Statement
 Given a database of users and their movie ratings, can we build a recommender that predicts a ranked list of movie recommendations that the user would like to watch?
 
-
-
 ### Data Sources
 
 - **[MovieLens](https://grouplens.org/datasets/movielens/latest/)**: The user rating data is taken from MovieLens. MovieLens is a movie recommendation service maintained by GroupLens, a research group at the University of Minnesota and provides data on movies and user ratings. The dataset used for this project is the `MovieLens Latest Dataset - Small`. The small dataset, which consists of 100,000 ratings on 9724 movies by 610 users, was chosen due to limitations in available computational power as compared to the `MovieLens Latest Dataset - Full`, which contains 27,000,000 ratings. The small dataset was curated from the full dataset by keeping users that have rated minimum 20 movies. This is a more effective method rather than randomly choosing users from the full dataset and running into an issue of data not missing at random.
@@ -22,14 +19,6 @@ Given a database of users and their movie ratings, can we build a recommender th
 - **[IMDb](https://www.imdb.com/interfaces/)**: Movie popularity data is taken from IMDb. Average rating and number of votes for each movie is extracted from this dataset. The IMDb database is huge and much more popular amongst users than TMDB.
 
 - **[TMDB](https://www.themoviedb.org/?language=en-US)**: Movie popularity, tagline, synopsis, keywords, director and cast data comes from TMDB. The TMDB database is less popular than IMDb, but unlike IMDb, it is driven by the user community and has much more diverse features as mentioned above. This data is taken from [Kaggle](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset).
-
-### Data Exploration 
-
-![](https://github.com/ankitadpatil/Hybrid-Movie-Recommender/blob/main/images/ratings.png)
-![](https://github.com/ankitadpatil/Hybrid-Movie-Recommender/blob/main/images/average_rating.png)
-![](https://github.com/ankitadpatil/Hybrid-Movie-Recommender/blob/main/images/genre_popularity.png)
-![](https://github.com/ankitadpatil/Hybrid-Movie-Recommender/blob/main/images/genre_ratings.png)
-![](https://github.com/ankitadpatil/Hybrid-Movie-Recommender/blob/main/images/ratings_per_movie.png)
 
 ### Approach
 
@@ -47,8 +36,6 @@ Recommender systems are used to predict a user's rating on an unseen item and re
 - It is also important to note that this recommendation can only get as good as it's features. And since these are engineered manually, this model highly relies on domain knowledge for its performance. Additionally, the model's recommendations are less diverse in recommending new items as it relies on user's existing interests. It can also recommend items with low ratings.
 
 **Cosine Similarity** - Cosine similarity is a metric to measure similarity between two vectors. Smaller the angle between the two vectors, larger the similarity between the two. Similarity between two movies or two users can be quantified using cosine similarity. If we consider movies and users as vectors where features form dimensions of the vectors, the cosine of angle between these two vectors (movies/users) gives similarity between the two movies or two users. The mathematical formula for calculating cosine similarity is -
-
-![](https://github.com/ankitadpatil/Hybrid-Movie-Recommender/blob/main/images/CosineSimilarity.png)
 
 **TF-IDF (Term Frequency - Inverse Document Frequency)** is a measure of how relevant a word is to a document in a collection of documents. TF-IDF caluculates frequency of a word in a document and in a collection of documents. The rank of every word is directly proportional to its frequency in the document, but inversely proportional to its frequency across multiple documents. So if a word is very common and appears in the context of many movies, it is ranked lower and if the word appears in the context of only one movie, it is ranked higher. TF-IDF is primarily used to convert text into numbers. 
 
